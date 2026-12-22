@@ -1,6 +1,6 @@
 # Boba Express Niamey
 
-Site vitrine et prise de commande pour Boba Express, une enseigne de bubble tea et de milkshakes à Niamey (Niger). Le client compose sa boisson, remplit son panier et envoie sa commande sur WhatsApp, déjà mise en forme pour l'équipe.
+Maquette fonctionnelle d'un site vitrine avec prise de commande, réalisée pour une proposition client à Boba Express, une enseigne de bubble tea et de milkshakes à Niamey (Niger). Le client compose sa boisson, remplit son panier et envoie sa commande sur WhatsApp, déjà mise en forme pour l'équipe.
 
 **Démo :** https://bobaexpress-niamey.vercel.app
 
@@ -51,7 +51,7 @@ Le site répond sur http://localhost:3000. Aucune variable d'environnement n'est
 
 ## Statut
 
-En ligne. Cadre du projet (commande client ou projet personnel) : [à confirmer].
+Maquette réalisée pour une proposition client. La démo est en ligne.
 
 ## Crédits
 
